@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Sun 29 Nov 17:06:04 +03 2026
-# Total number of blocked lines: 62172
+# Ad blocking hosts generated Sun 29 Nov 18:06:05 +03 2026
+# Total number of blocked lines: 62174
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -4622,6 +4622,7 @@
 0.0.0.0	analytics.clickpathmedia.com
 0.0.0.0	analytics.cloudron.io
 0.0.0.0	analytics.console.aws.a2z.com
+0.0.0.0	analytics.csasecurityapp.com
 0.0.0.0	analytics-dev.bettermeter.com
 0.0.0.0	analytics.dugun.com
 0.0.0.0	analytics.edgekey.net
@@ -35707,6 +35708,7 @@
 ::	analytics.clickpathmedia.com
 ::	analytics.cloudron.io
 ::	analytics.console.aws.a2z.com
+::	analytics.csasecurityapp.com
 ::	analytics-dev.bettermeter.com
 ::	analytics.dugun.com
 ::	analytics.edgekey.net
