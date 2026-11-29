@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Sun 29 Nov 02:06:04 +03 2026
-# Total number of blocked lines: 62166
+# Ad blocking hosts generated Sun 29 Nov 03:06:04 +03 2026
+# Total number of blocked lines: 62170
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -576,6 +576,7 @@
 0.0.0.0	911.x24hr.com
 0.0.0.0	912.lazulya.com
 0.0.0.0	9145021.fls.doubleclick.net
+0.0.0.0	914trk.com
 0.0.0.0	922.hittail.com
 0.0.0.0	93367.hittail.com
 0.0.0.0	9394.hittail.com
@@ -22311,6 +22312,7 @@
 0.0.0.0	se.cqcounter.com
 0.0.0.0	secre.jp
 0.0.0.0	secretgirlfriend.net
+0.0.0.0	secretnot.com
 0.0.0.0	secretosdelagua.fr
 0.0.0.0	secretspiders.com
 0.0.0.0	secret.xn--oogle-wmc.com
@@ -31658,6 +31660,7 @@
 ::	911.x24hr.com
 ::	912.lazulya.com
 ::	9145021.fls.doubleclick.net
+::	914trk.com
 ::	922.hittail.com
 ::	93367.hittail.com
 ::	9394.hittail.com
@@ -53393,6 +53396,7 @@
 ::	se.cqcounter.com
 ::	secre.jp
 ::	secretgirlfriend.net
+::	secretnot.com
 ::	secretosdelagua.fr
 ::	secretspiders.com
 ::	secret.xn--oogle-wmc.com
