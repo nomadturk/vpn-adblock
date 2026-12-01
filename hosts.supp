@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Tue  1 Dec 23:06:04 +03 2026
-# Total number of blocked lines: 62176
+# Ad blocking hosts generated Wed  2 Dec 00:06:05 +03 2026
+# Total number of blocked lines: 62182
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -4314,9 +4314,11 @@
 0.0.0.0	a.gsmarena.com
 0.0.0.0	ag.tags.crwdcntrl.net
 0.0.0.0	agt.net
+0.0.0.0	agt.p.360.cn
 0.0.0.0	agwebshots.112.2o7.net
 0.0.0.0	agyahooag.112.2o7.net
 0.0.0.0	ag.yieldoptimizer.com
+0.0.0.0	ahacdn.me
 0.0.0.0	ahalogy.com
 0.0.0.0	aheadday.com
 0.0.0.0	a.heavy-r.com
@@ -22623,6 +22625,7 @@
 0.0.0.0	se.sitestat.com
 0.0.0.0	session.bugsnag.kindle.amazon.dev
 0.0.0.0	sessioncam.com
+0.0.0.0	session-replay.browser-intake-datadoghq.com
 0.0.0.0	sessions.bugsnag.com
 0.0.0.0	setrise.nl
 0.0.0.0	setting.adzcore.com
@@ -35401,9 +35404,11 @@
 ::	a.gsmarena.com
 ::	ag.tags.crwdcntrl.net
 ::	agt.net
+::	agt.p.360.cn
 ::	agwebshots.112.2o7.net
 ::	agyahooag.112.2o7.net
 ::	ag.yieldoptimizer.com
+::	ahacdn.me
 ::	ahalogy.com
 ::	aheadday.com
 ::	a.heavy-r.com
@@ -53710,6 +53715,7 @@
 ::	se.sitestat.com
 ::	session.bugsnag.kindle.amazon.dev
 ::	sessioncam.com
+::	session-replay.browser-intake-datadoghq.com
 ::	sessions.bugsnag.com
 ::	setrise.nl
 ::	setting.adzcore.com
