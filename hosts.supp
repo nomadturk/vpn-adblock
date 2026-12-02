@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Wed  2 Dec 14:06:05 +03 2026
-# Total number of blocked lines: 62184
+# Ad blocking hosts generated Wed  2 Dec 15:06:05 +03 2026
+# Total number of blocked lines: 62186
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -13310,6 +13310,7 @@
 0.0.0.0	gr.adserver.yahoo.com
 0.0.0.0	grafix.xxxcounter.com
 0.0.0.0	graizoah.com
+0.0.0.0	grammarbaby.com
 0.0.0.0	grandeweddings.com
 0.0.0.0	grandfatherguitar.com
 0.0.0.0	grandtheftwiki.fr
@@ -44401,6 +44402,7 @@
 ::	gr.adserver.yahoo.com
 ::	grafix.xxxcounter.com
 ::	graizoah.com
+::	grammarbaby.com
 ::	grandeweddings.com
 ::	grandfatherguitar.com
 ::	grandtheftwiki.fr
