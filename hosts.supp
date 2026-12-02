@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Wed  2 Dec 19:06:05 +03 2026
-# Total number of blocked lines: 62186
+# Ad blocking hosts generated Wed  2 Dec 20:06:05 +03 2026
+# Total number of blocked lines: 62188
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -26234,6 +26234,7 @@
 0.0.0.0	unif-id.ssp.inmobi.com
 0.0.0.0	unified.adsafeprotected.com
 0.0.0.0	unifiedbidding.ad.smaato.net
+0.0.0.0	unifybots.com
 0.0.0.0	uniguide.fr
 0.0.0.0	unilever.demdex.net
 0.0.0.0	unileverna.tt.omtrdc.net
@@ -57326,6 +57327,7 @@
 ::	unif-id.ssp.inmobi.com
 ::	unified.adsafeprotected.com
 ::	unifiedbidding.ad.smaato.net
+::	unifybots.com
 ::	uniguide.fr
 ::	unilever.demdex.net
 ::	unileverna.tt.omtrdc.net
