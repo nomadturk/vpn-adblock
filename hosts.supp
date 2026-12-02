@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Wed  2 Dec 11:06:05 +03 2026
-# Total number of blocked lines: 62182
+# Ad blocking hosts generated Wed  2 Dec 12:06:12 +03 2026
+# Total number of blocked lines: 62184
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -19170,6 +19170,7 @@
 0.0.0.0	other.upqzfile.com
 0.0.0.0	other.xxxcounter.com
 0.0.0.0	otheve.beacon.qq.com
+0.0.0.0	otidapi.com
 0.0.0.0	otletdivak.hu
 0.0.0.0	otnolatrnup.com
 0.0.0.0	otpercpiheno.blogspot.com
@@ -50260,6 +50261,7 @@
 ::	other.upqzfile.com
 ::	other.xxxcounter.com
 ::	otheve.beacon.qq.com
+::	otidapi.com
 ::	otletdivak.hu
 ::	otnolatrnup.com
 ::	otpercpiheno.blogspot.com
