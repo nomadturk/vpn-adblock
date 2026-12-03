@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Thu  3 Dec 16:06:05 +03 2026
-# Total number of blocked lines: 62194
+# Ad blocking hosts generated Thu  3 Dec 17:06:05 +03 2026
+# Total number of blocked lines: 62192
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -4318,7 +4318,6 @@
 0.0.0.0	agwebshots.112.2o7.net
 0.0.0.0	agyahooag.112.2o7.net
 0.0.0.0	ag.yieldoptimizer.com
-0.0.0.0	ahacdn.me
 0.0.0.0	ahalogy.com
 0.0.0.0	aheadday.com
 0.0.0.0	a.heavy-r.com
@@ -35414,7 +35413,6 @@
 ::	agwebshots.112.2o7.net
 ::	agyahooag.112.2o7.net
 ::	ag.yieldoptimizer.com
-::	ahacdn.me
 ::	ahalogy.com
 ::	aheadday.com
 ::	a.heavy-r.com
