@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Thu  3 Dec 12:06:05 +03 2026
-# Total number of blocked lines: 62188
+# Ad blocking hosts generated Thu  3 Dec 13:06:05 +03 2026
+# Total number of blocked lines: 62194
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -24373,6 +24373,7 @@
 0.0.0.0	sync.technoratimedia.com
 0.0.0.0	sync.tidaltv.com.akadns.net
 0.0.0.0	sync-tm.everesttech.net
+0.0.0.0	synctrack.io
 0.0.0.0	sync.tubemogul.com
 0.0.0.0	sync.upravel.com
 0.0.0.0	sync-usva.tidaltv.com.akadns.net
@@ -25369,6 +25370,7 @@
 0.0.0.0	tracker.leadenhancer.com
 0.0.0.0	tracker.marinsm.com
 0.0.0.0	tracker.mattel.com
+0.0.0.0	tracker.metricool.com
 0.0.0.0	tracker.mmdlv.it
 0.0.0.0	tracker.mozo.com.au
 0.0.0.0	tracker.nbcuas.com
@@ -25435,6 +25437,7 @@
 0.0.0.0	tracking.dsmmadvantage.com
 0.0.0.0	tracking.dtiserv2.com
 0.0.0.0	tracking.edvisors.com
+0.0.0.0	tracking.effinity.fr
 0.0.0.0	tracking.engagedigitalmedia.com
 0.0.0.0	tracking.ensonhaber.com
 0.0.0.0	tracking.epicgames.com
@@ -55466,6 +55469,7 @@
 ::	sync.technoratimedia.com
 ::	sync.tidaltv.com.akadns.net
 ::	sync-tm.everesttech.net
+::	synctrack.io
 ::	sync.tubemogul.com
 ::	sync.upravel.com
 ::	sync-usva.tidaltv.com.akadns.net
@@ -56462,6 +56466,7 @@
 ::	tracker.leadenhancer.com
 ::	tracker.marinsm.com
 ::	tracker.mattel.com
+::	tracker.metricool.com
 ::	tracker.mmdlv.it
 ::	tracker.mozo.com.au
 ::	tracker.nbcuas.com
@@ -56528,6 +56533,7 @@
 ::	tracking.dsmmadvantage.com
 ::	tracking.dtiserv2.com
 ::	tracking.edvisors.com
+::	tracking.effinity.fr
 ::	tracking.engagedigitalmedia.com
 ::	tracking.ensonhaber.com
 ::	tracking.epicgames.com
