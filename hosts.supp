@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri  4 Dec 15:06:05 +03 2026
-# Total number of blocked lines: 62192
+# Ad blocking hosts generated Fri  4 Dec 16:06:04 +03 2026
+# Total number of blocked lines: 62182
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -1973,7 +1973,6 @@
 0.0.0.0	ad.rfp.fout.jp
 0.0.0.0	adriver.ru
 0.0.0.0	ad.ro.doubleclick.net
-0.0.0.0	adrolays.de
 0.0.0.0	adroll.com
 0.0.0.0	adrotate.de
 0.0.0.0	ad-rotator.com
@@ -7601,7 +7600,6 @@
 0.0.0.0	cbstelevisiondistribution.112.2o7.net
 0.0.0.0	cbstv.us.intellitxt.com
 0.0.0.0	cbt5.sdalfurqanjember.sch.id
-0.0.0.0	cbzxy.com
 0.0.0.0	cc5f.dnyp.com
 0.0.0.0	cc.adingo.jp
 0.0.0.0	cca-iad2.rubiconproject.com
@@ -8536,6 +8534,7 @@
 0.0.0.0	click.digital.metaquestmail.com
 0.0.0.0	click.discord.com
 0.0.0.0	click.e.bbcmail.co.uk
+0.0.0.0	clickedyclick.com
 0.0.0.0	click.email.bbc.com
 0.0.0.0	click.email.lhh.com
 0.0.0.0	click.email.microsoftemail.com
@@ -9590,7 +9589,6 @@
 0.0.0.0	cpx.to
 0.0.0.0	cqcounter.com
 0.0.0.0	cra-arc-gc-ca.noads.biz
-0.0.0.0	crabbychin.com
 0.0.0.0	cra-documents.ca
 0.0.0.0	cra-etransfer.online
 0.0.0.0	cra.hum.works
@@ -24548,7 +24546,6 @@
 0.0.0.0	takeforme.xyz
 0.0.0.0	takemallelectric.com
 0.0.0.0	takeoneaudio.jp
-0.0.0.0	takethatad.com
 0.0.0.0	taletela.us.intellitxt.com
 0.0.0.0	tali.iad-03.braze.com
 0.0.0.0	talkaxis.com
@@ -25086,7 +25083,6 @@
 0.0.0.0	tlio.forskningsnytt.info
 0.0.0.0	t.lkqd.net
 0.0.0.0	tls.dxsvr.com
-0.0.0.0	tls.telemetry.swe.quicinc.com
 0.0.0.0	tlvmedia.com
 0.0.0.0	tlx.3lift.com
 0.0.0.0	t.marketing.goindigo.in
@@ -30798,7 +30794,6 @@
 0.0.0.0	xtainment.net
 0.0.0.0	xtendmedia.com
 0.0.0.0	x.thecatmachine.com
-0.0.0.0	x-traceur.com
 0.0.0.0	xtracker.logimeter.com
 0.0.0.0	xtrasizeoriginal.com.br
 0.0.0.0	xtr.carambo.la
@@ -33068,7 +33063,6 @@
 ::	ad.rfp.fout.jp
 ::	adriver.ru
 ::	ad.ro.doubleclick.net
-::	adrolays.de
 ::	adroll.com
 ::	adrotate.de
 ::	ad-rotator.com
@@ -38696,7 +38690,6 @@
 ::	cbstelevisiondistribution.112.2o7.net
 ::	cbstv.us.intellitxt.com
 ::	cbt5.sdalfurqanjember.sch.id
-::	cbzxy.com
 ::	cc5f.dnyp.com
 ::	cc.adingo.jp
 ::	cca-iad2.rubiconproject.com
@@ -39631,6 +39624,7 @@
 ::	click.digital.metaquestmail.com
 ::	click.discord.com
 ::	click.e.bbcmail.co.uk
+::	clickedyclick.com
 ::	click.email.bbc.com
 ::	click.email.lhh.com
 ::	click.email.microsoftemail.com
@@ -40685,7 +40679,6 @@
 ::	cpx.to
 ::	cqcounter.com
 ::	cra-arc-gc-ca.noads.biz
-::	crabbychin.com
 ::	cra-documents.ca
 ::	cra-etransfer.online
 ::	cra.hum.works
@@ -55643,7 +55636,6 @@
 ::	takeforme.xyz
 ::	takemallelectric.com
 ::	takeoneaudio.jp
-::	takethatad.com
 ::	taletela.us.intellitxt.com
 ::	tali.iad-03.braze.com
 ::	talkaxis.com
@@ -56181,7 +56173,6 @@
 ::	tlio.forskningsnytt.info
 ::	t.lkqd.net
 ::	tls.dxsvr.com
-::	tls.telemetry.swe.quicinc.com
 ::	tlvmedia.com
 ::	tlx.3lift.com
 ::	t.marketing.goindigo.in
@@ -61893,7 +61884,6 @@
 ::	xtainment.net
 ::	xtendmedia.com
 ::	x.thecatmachine.com
-::	x-traceur.com
 ::	xtracker.logimeter.com
 ::	xtrasizeoriginal.com.br
 ::	xtr.carambo.la
