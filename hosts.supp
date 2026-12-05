@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Sat  5 Dec 03:06:05 +03 2026
-# Total number of blocked lines: 62182
+# Ad blocking hosts generated Sat  5 Dec 04:06:05 +03 2026
+# Total number of blocked lines: 62184
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -78,6 +78,7 @@
 0.0.0.0	118605-5437.link.iwanttodeliver.com
 0.0.0.0	1188.api.swrve.com
 0.0.0.0	1188.content.swrve.com
+0.0.0.0	1-1ads.com
 0.0.0.0	11zz.com
 0.0.0.0	12112336.pix-cdn.org
 0.0.0.0	12123059.fls.doubleclick.net
@@ -31168,6 +31169,7 @@
 ::	118605-5437.link.iwanttodeliver.com
 ::	1188.api.swrve.com
 ::	1188.content.swrve.com
+::	1-1ads.com
 ::	11zz.com
 ::	12112336.pix-cdn.org
 ::	12123059.fls.doubleclick.net
