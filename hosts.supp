@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Thu 10 Dec 13:06:05 +03 2026
-# Total number of blocked lines: 62188
+# Ad blocking hosts generated Thu 10 Dec 14:06:05 +03 2026
+# Total number of blocked lines: 62190
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -12026,6 +12026,7 @@
 0.0.0.0	fastcounter.linkexchange.nl
 0.0.0.0	fastdownload10.com
 0.0.0.0	fast.ecs.demdex.net
+0.0.0.0	fastertrain.com
 0.0.0.0	fast.fairfaxau.demdex.net
 0.0.0.0	fast.fairfax.demdex.net
 0.0.0.0	fast.fanatik.com.tr
@@ -43119,6 +43120,7 @@
 ::	fastcounter.linkexchange.nl
 ::	fastdownload10.com
 ::	fast.ecs.demdex.net
+::	fastertrain.com
 ::	fast.fairfaxau.demdex.net
 ::	fast.fairfax.demdex.net
 ::	fast.fanatik.com.tr
