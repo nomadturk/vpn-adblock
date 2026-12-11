@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri 11 Dec 15:06:05 +03 2026
-# Total number of blocked lines: 62192
+# Ad blocking hosts generated Fri 11 Dec 16:06:05 +03 2026
+# Total number of blocked lines: 62178
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -1398,7 +1398,6 @@
 0.0.0.0	adchimp.com
 0.0.0.0	ad.cibleclick.com
 0.0.0.0	ad.cl.doubleclick.net
-0.0.0.0	adclick.com
 0.0.0.0	adclick.g.doubleclick.net
 0.0.0.0	adclick.hit.gemius.pl
 0.0.0.0	ad.clickotmedia.com
@@ -2830,7 +2829,6 @@
 0.0.0.0	adserver.sandbox.cxad.cxense.com
 0.0.0.0	adserver.sanomawsoy.fi
 0.0.0.0	adserver.sciflicks.com
-0.0.0.0	adserver.scr.sk
 0.0.0.0	adserver.seniorfriendfinder.com
 0.0.0.0	adserver.sextracker.com
 0.0.0.0	adserver.shadow.snapads.com
@@ -4535,7 +4533,6 @@
 0.0.0.0	ameritradeogilvy.112.2o7.net
 0.0.0.0	amer.rel.msn.com
 0.0.0.0	a.mgid.com
-0.0.0.0	amidsttruly.com
 0.0.0.0	a.mktw.net
 0.0.0.0	am-match.taboola.com
 0.0.0.0	amoad.com
@@ -8370,7 +8367,6 @@
 0.0.0.0	chi.outbrain.com
 0.0.0.0	chip.de.intellitxt.com
 0.0.0.0	chip.popmarker.com
-0.0.0.0	chitika.net
 0.0.0.0	c.hit.ua
 0.0.0.0	c.hk.msn.com
 0.0.0.0	chlcotrk.com
@@ -9091,7 +9087,6 @@
 0.0.0.0	compnet.us.intellitxt.com
 0.0.0.0	COMpolice.com
 0.0.0.0	COMpolice.net
-0.0.0.0	comprabanner.it
 0.0.0.0	compufixshop.com
 0.0.0.0	compulenta.ru.intellitxt.com
 0.0.0.0	computeractive.uk.intellitxt.com
@@ -10394,7 +10389,6 @@
 0.0.0.0	diazepam.ourtablets.com
 0.0.0.0	diazepam.razma.net
 0.0.0.0	diazepam.shengen.ru
-0.0.0.0	dicecandies.com
 0.0.0.0	dickssportinggoods.demdex.net
 0.0.0.0	did.ijinshan.com
 0.0.0.0	didrex.1.p2l.info
@@ -17585,6 +17579,7 @@
 0.0.0.0	mookie1.com
 0.0.0.0	mookie1.com.edgekey.net
 0.0.0.0	moonvids.online
+0.0.0.0	moonwager.com
 0.0.0.0	m.openv.tv
 0.0.0.0	mopub.com
 0.0.0.0	morefastermac.trade
@@ -20238,7 +20233,6 @@
 0.0.0.0	p.raasnet.com
 0.0.0.0	practeddagek.club
 0.0.0.0	practicehazard.com
-0.0.0.0	praddpro.de
 0.0.0.0	praktijkewalts.info
 0.0.0.0	praktijkmariekehuisman.nl
 0.0.0.0	pr.analytics.console.aws.a2z.com
@@ -22795,7 +22789,6 @@
 0.0.0.0	sibautomation.com
 0.0.0.0	sicksmash.com
 0.0.0.0	sidare.homes
-0.0.0.0	sidebar.angelfire.com
 0.0.0.0	sideshow.directtrack.com
 0.0.0.0	s.idio.co
 0.0.0.0	siemens.d1.sc.omtrdc.net
@@ -32493,7 +32486,6 @@
 ::	adchimp.com
 ::	ad.cibleclick.com
 ::	ad.cl.doubleclick.net
-::	adclick.com
 ::	adclick.g.doubleclick.net
 ::	adclick.hit.gemius.pl
 ::	ad.clickotmedia.com
@@ -33925,7 +33917,6 @@
 ::	adserver.sandbox.cxad.cxense.com
 ::	adserver.sanomawsoy.fi
 ::	adserver.sciflicks.com
-::	adserver.scr.sk
 ::	adserver.seniorfriendfinder.com
 ::	adserver.sextracker.com
 ::	adserver.shadow.snapads.com
@@ -35630,7 +35621,6 @@
 ::	ameritradeogilvy.112.2o7.net
 ::	amer.rel.msn.com
 ::	a.mgid.com
-::	amidsttruly.com
 ::	a.mktw.net
 ::	am-match.taboola.com
 ::	amoad.com
@@ -39465,7 +39455,6 @@
 ::	chi.outbrain.com
 ::	chip.de.intellitxt.com
 ::	chip.popmarker.com
-::	chitika.net
 ::	c.hit.ua
 ::	c.hk.msn.com
 ::	chlcotrk.com
@@ -40186,7 +40175,6 @@
 ::	compnet.us.intellitxt.com
 ::	COMpolice.com
 ::	COMpolice.net
-::	comprabanner.it
 ::	compufixshop.com
 ::	compulenta.ru.intellitxt.com
 ::	computeractive.uk.intellitxt.com
@@ -41489,7 +41477,6 @@
 ::	diazepam.ourtablets.com
 ::	diazepam.razma.net
 ::	diazepam.shengen.ru
-::	dicecandies.com
 ::	dickssportinggoods.demdex.net
 ::	did.ijinshan.com
 ::	didrex.1.p2l.info
@@ -48680,6 +48667,7 @@
 ::	mookie1.com
 ::	mookie1.com.edgekey.net
 ::	moonvids.online
+::	moonwager.com
 ::	m.openv.tv
 ::	mopub.com
 ::	morefastermac.trade
@@ -51333,7 +51321,6 @@
 ::	p.raasnet.com
 ::	practeddagek.club
 ::	practicehazard.com
-::	praddpro.de
 ::	praktijkewalts.info
 ::	praktijkmariekehuisman.nl
 ::	pr.analytics.console.aws.a2z.com
@@ -53890,7 +53877,6 @@
 ::	sibautomation.com
 ::	sicksmash.com
 ::	sidare.homes
-::	sidebar.angelfire.com
 ::	sideshow.directtrack.com
 ::	s.idio.co
 ::	siemens.d1.sc.omtrdc.net
