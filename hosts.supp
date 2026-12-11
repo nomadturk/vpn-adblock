@@ -1,5 +1,5 @@
 #<local-data>
-# Ad blocking hosts generated Fri 11 Dec 11:06:04 +03 2026
+# Ad blocking hosts generated Fri 11 Dec 12:06:06 +03 2026
 # Total number of blocked lines: 62192
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
@@ -4634,6 +4634,7 @@
 0.0.0.0	analytics-events.inshorts.com
 0.0.0.0	analytics.ext.go-tellm.com
 0.0.0.0	analytics.facebook.com
+0.0.0.0	analytics.falais.com
 0.0.0.0	analytics-fe.digital-cloud-prem.medallia.eu
 0.0.0.0	analytics.ff.avast.com
 0.0.0.0	analytics.flipperdevices.com
@@ -6538,7 +6539,6 @@
 0.0.0.0	bergeresdefrance.fr
 0.0.0.0	berldk.nuggad.net
 0.0.0.0	berlinprotocols.shop
-0.0.0.0	berp.com
 0.0.0.0	berrytots.com
 0.0.0.0	bertelwissenprod.122.2o7.net
 0.0.0.0	besacon.fr
@@ -35729,6 +35729,7 @@
 ::	analytics-events.inshorts.com
 ::	analytics.ext.go-tellm.com
 ::	analytics.facebook.com
+::	analytics.falais.com
 ::	analytics-fe.digital-cloud-prem.medallia.eu
 ::	analytics.ff.avast.com
 ::	analytics.flipperdevices.com
@@ -37633,7 +37634,6 @@
 ::	bergeresdefrance.fr
 ::	berldk.nuggad.net
 ::	berlinprotocols.shop
-::	berp.com
 ::	berrytots.com
 ::	bertelwissenprod.122.2o7.net
 ::	besacon.fr
