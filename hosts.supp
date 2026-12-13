@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Mon 14 Dec 00:06:05 +03 2026
-# Total number of blocked lines: 62178
+# Ad blocking hosts generated Mon 14 Dec 01:06:06 +03 2026
+# Total number of blocked lines: 62192
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -23463,6 +23463,7 @@
 0.0.0.0	sstats.adobe.com
 0.0.0.0	sstats.teenvogue.com
 0.0.0.0	ss.tiscali.it
+0.0.0.0	sstrk.printemps.com
 0.0.0.0	ssum.casalemedia.com
 0.0.0.0	ssum-sec.casalemedia.com
 0.0.0.0	ssxd.mediav.com
@@ -25212,6 +25213,7 @@
 0.0.0.0	topsites.blogflux.com
 0.0.0.0	topsites.com.br
 0.0.0.0	topsocialite.us.intellitxt.com
+0.0.0.0	topsolutions.ttrk.io
 0.0.0.0	topspeed.us.intellitxt.com
 0.0.0.0	topstats.com
 0.0.0.0	toptechreviews.us.intellitxt.com
@@ -25850,8 +25852,10 @@
 0.0.0.0	trk.cachemetracking.com
 0.0.0.0	trk.cetrk.com
 0.0.0.0	trk.clinch.co
+0.0.0.0	trk.cultura.com
 0.0.0.0	trk.enecto.com
 0.0.0.0	trk.etrigue.com
+0.0.0.0	trk.gamebassadors.network
 0.0.0.0	trk.games-to-run123.com
 0.0.0.0	trk.hot-mob.com
 0.0.0.0	trk.in25app.com
@@ -25865,11 +25869,13 @@
 0.0.0.0	trkoptimizer.com
 0.0.0.0	trk.pinterest.com
 0.0.0.0	trkpnt.ongage.net
+0.0.0.0	trkr.aso1.net
 0.0.0.0	trk.securesmrt-dt.com
 0.0.0.0	trk.storyly.io
 0.0.0.0	trk.superads.cn
 0.0.0.0	trk.techtarget.com
 0.0.0.0	trk.tidaltv.com
+0.0.0.0	trk.verify-session.com
 0.0.0.0	trk.vidible.tv
 0.0.0.0	trk.wdacashtrk.com
 0.0.0.0	trkweb.clinch.co
@@ -27006,6 +27012,7 @@
 0.0.0.0	vt.myvisualiq.net
 0.0.0.0	vtracy.de
 0.0.0.0	vtrk.doubleverify.com
+0.0.0.0	vtrk.dv.tech
 0.0.0.0	vu.adschoom.com
 0.0.0.0	vue.comm100.com
 0.0.0.0	vulcan.branch.io
@@ -54551,6 +54558,7 @@
 ::	sstats.adobe.com
 ::	sstats.teenvogue.com
 ::	ss.tiscali.it
+::	sstrk.printemps.com
 ::	ssum.casalemedia.com
 ::	ssum-sec.casalemedia.com
 ::	ssxd.mediav.com
@@ -56300,6 +56308,7 @@
 ::	topsites.blogflux.com
 ::	topsites.com.br
 ::	topsocialite.us.intellitxt.com
+::	topsolutions.ttrk.io
 ::	topspeed.us.intellitxt.com
 ::	topstats.com
 ::	toptechreviews.us.intellitxt.com
@@ -56938,8 +56947,10 @@
 ::	trk.cachemetracking.com
 ::	trk.cetrk.com
 ::	trk.clinch.co
+::	trk.cultura.com
 ::	trk.enecto.com
 ::	trk.etrigue.com
+::	trk.gamebassadors.network
 ::	trk.games-to-run123.com
 ::	trk.hot-mob.com
 ::	trk.in25app.com
@@ -56953,11 +56964,13 @@
 ::	trkoptimizer.com
 ::	trk.pinterest.com
 ::	trkpnt.ongage.net
+::	trkr.aso1.net
 ::	trk.securesmrt-dt.com
 ::	trk.storyly.io
 ::	trk.superads.cn
 ::	trk.techtarget.com
 ::	trk.tidaltv.com
+::	trk.verify-session.com
 ::	trk.vidible.tv
 ::	trk.wdacashtrk.com
 ::	trkweb.clinch.co
@@ -58094,6 +58107,7 @@
 ::	vt.myvisualiq.net
 ::	vtracy.de
 ::	vtrk.doubleverify.com
+::	vtrk.dv.tech
 ::	vu.adschoom.com
 ::	vue.comm100.com
 ::	vulcan.branch.io
