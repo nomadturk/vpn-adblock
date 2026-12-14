@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Mon 14 Dec 08:06:04 +03 2026
-# Total number of blocked lines: 62192
+# Ad blocking hosts generated Mon 14 Dec 09:06:05 +03 2026
+# Total number of blocked lines: 62194
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -23116,6 +23116,7 @@
 0.0.0.0	sociomantic.com
 0.0.0.0	socket.streamable.com
 0.0.0.0	socom.es
+0.0.0.0	socrepes.shop
 0.0.0.0	sofa01.webtrekk.net
 0.0.0.0	sofaglobal.best
 0.0.0.0	sofeminine.uk.intellitxt.com
@@ -54211,6 +54212,7 @@
 ::	sociomantic.com
 ::	socket.streamable.com
 ::	socom.es
+::	socrepes.shop
 ::	sofa01.webtrekk.net
 ::	sofaglobal.best
 ::	sofeminine.uk.intellitxt.com
