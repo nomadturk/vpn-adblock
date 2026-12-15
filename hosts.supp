@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Tue 15 Dec 18:06:05 +03 2026
-# Total number of blocked lines: 62194
+# Ad blocking hosts generated Tue 15 Dec 19:06:05 +03 2026
+# Total number of blocked lines: 62190
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -7806,7 +7806,6 @@
 0.0.0.0	cdn.bizible.com
 0.0.0.0	cdn.blg-1216lb.com
 0.0.0.0	cdn.blisspointmedia.com
-0.0.0.0	cdn.bluebillywig.com
 0.0.0.0	cdn.blueconic.net
 0.0.0.0	cdn.bluecore.com
 0.0.0.0	cdn.bncloudfl.com
@@ -30438,7 +30437,6 @@
 0.0.0.0	www.urlcash.net
 0.0.0.0	www.urldelivery.com
 0.0.0.0	www.usadserver.com
-0.0.0.0	www.usefomo.com
 0.0.0.0	www.usemax.de
 0.0.0.0	www.usenetjunction.com
 0.0.0.0	www.users.dialstart.net
@@ -38902,7 +38900,6 @@
 ::	cdn.bizible.com
 ::	cdn.blg-1216lb.com
 ::	cdn.blisspointmedia.com
-::	cdn.bluebillywig.com
 ::	cdn.blueconic.net
 ::	cdn.bluecore.com
 ::	cdn.bncloudfl.com
@@ -61534,7 +61531,6 @@
 ::	www.urlcash.net
 ::	www.urldelivery.com
 ::	www.usadserver.com
-::	www.usefomo.com
 ::	www.usemax.de
 ::	www.usenetjunction.com
 ::	www.users.dialstart.net
