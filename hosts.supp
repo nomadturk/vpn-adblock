@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Wed 16 Dec 22:06:05 +03 2026
-# Total number of blocked lines: 62190
+# Ad blocking hosts generated Wed 16 Dec 23:06:05 +03 2026
+# Total number of blocked lines: 62188
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -14836,7 +14836,6 @@
 0.0.0.0	i.po.st
 0.0.0.0	ipredictive.com
 0.0.0.0	ipr.n11.com
-0.0.0.0	ip.ro
 0.0.0.0	iprocollect.realmedia.com
 0.0.0.0	ipromsi.iprom.net
 0.0.0.0	ips-img.iperceptions.com
@@ -45930,7 +45929,6 @@
 ::	i.po.st
 ::	ipredictive.com
 ::	ipr.n11.com
-::	ip.ro
 ::	iprocollect.realmedia.com
 ::	ipromsi.iprom.net
 ::	ips-img.iperceptions.com
