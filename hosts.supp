@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Thu 17 Dec 21:06:05 +03 2026
-# Total number of blocked lines: 62188
+# Ad blocking hosts generated Thu 17 Dec 22:06:05 +03 2026
+# Total number of blocked lines: 62192
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -11769,6 +11769,7 @@
 0.0.0.0	events-stream-svc.usw2.cordial.com
 0.0.0.0	events.tabmo.io
 0.0.0.0	event-staging.inner-active.mobi
+0.0.0.0	events-temp.artlist.io
 0.0.0.0	event-stream.spot.im
 0.0.0.0	events.tremorhub.com
 0.0.0.0	events-us-east-1.ipredictive.com
@@ -26011,6 +26012,7 @@
 0.0.0.0	tvpixel.com
 0.0.0.0	tv-rightcelebrity.us.intellitxt.com
 0.0.0.0	tv.rlcdn.com
+0.0.0.0	tvscipixel.com
 0.0.0.0	tvseriesfinale.us.intellitxt.com
 0.0.0.0	tvshowslist.com
 0.0.0.0	tvshowsnow.tvmax.hop.clickbank.net
@@ -42862,6 +42864,7 @@
 ::	events-stream-svc.usw2.cordial.com
 ::	events.tabmo.io
 ::	event-staging.inner-active.mobi
+::	events-temp.artlist.io
 ::	event-stream.spot.im
 ::	events.tremorhub.com
 ::	events-us-east-1.ipredictive.com
@@ -57104,6 +57107,7 @@
 ::	tvpixel.com
 ::	tv-rightcelebrity.us.intellitxt.com
 ::	tv.rlcdn.com
+::	tvscipixel.com
 ::	tvseriesfinale.us.intellitxt.com
 ::	tvshowslist.com
 ::	tvshowsnow.tvmax.hop.clickbank.net
