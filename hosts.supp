@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri 18 Dec 13:06:05 +03 2026
-# Total number of blocked lines: 62194
+# Ad blocking hosts generated Fri 18 Dec 14:06:05 +03 2026
+# Total number of blocked lines: 62196
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -18223,6 +18223,7 @@
 0.0.0.0	news-389767-mshome.com
 0.0.0.0	news6health.com
 0.0.0.0	newsadsppush.com
+0.0.0.0	news-bobeho.com
 0.0.0.0	newsbotnet.com
 0.0.0.0	news-cdn.site
 0.0.0.0	newscorp.grapeshot.co.uk
@@ -49319,6 +49320,7 @@
 ::	news-389767-mshome.com
 ::	news6health.com
 ::	newsadsppush.com
+::	news-bobeho.com
 ::	newsbotnet.com
 ::	news-cdn.site
 ::	newscorp.grapeshot.co.uk
