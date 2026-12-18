@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri 18 Dec 22:06:05 +03 2026
-# Total number of blocked lines: 62182
+# Ad blocking hosts generated Fri 18 Dec 23:06:05 +03 2026
+# Total number of blocked lines: 62184
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -23094,6 +23094,7 @@
 0.0.0.0	soarpower.com
 0.0.0.0	sobar.baidu.com
 0.0.0.0	sobolev.net.ru
+0.0.0.0	s.ocado.com
 0.0.0.0	soccergaming.us.intellitxt.com
 0.0.0.0	socdm.com
 0.0.0.0	sochr.com
@@ -54184,6 +54185,7 @@
 ::	soarpower.com
 ::	sobar.baidu.com
 ::	sobolev.net.ru
+::	s.ocado.com
 ::	soccergaming.us.intellitxt.com
 ::	socdm.com
 ::	sochr.com
