@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri 18 Dec 20:06:05 +03 2026
-# Total number of blocked lines: 62180
+# Ad blocking hosts generated Fri 18 Dec 21:06:05 +03 2026
+# Total number of blocked lines: 62182
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -25342,6 +25342,7 @@
 0.0.0.0	tracker.bt.uol.com.br
 0.0.0.0	tracker.cdnbye.com
 0.0.0.0	tracker.cl1.fidelizador.com
+0.0.0.0	tracker.clawodoo.com
 0.0.0.0	tracker.clicktrade.com
 0.0.0.0	tracker.colatv88xb.cc
 0.0.0.0	tracker.consumerpackage.net
@@ -56431,6 +56432,7 @@
 ::	tracker.bt.uol.com.br
 ::	tracker.cdnbye.com
 ::	tracker.cl1.fidelizador.com
+::	tracker.clawodoo.com
 ::	tracker.clicktrade.com
 ::	tracker.colatv88xb.cc
 ::	tracker.consumerpackage.net
