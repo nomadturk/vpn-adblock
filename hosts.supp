@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri 18 Dec 15:06:05 +03 2026
-# Total number of blocked lines: 62196
+# Ad blocking hosts generated Fri 18 Dec 16:06:04 +03 2026
+# Total number of blocked lines: 62180
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -4560,7 +4560,6 @@
 0.0.0.0	amp.permutive.com
 0.0.0.0	amp.rd.linksynergy.com
 0.0.0.0	amprtc.media.net
-0.0.0.0	ampscamp.net
 0.0.0.0	amrytt.adk2x.com
 0.0.0.0	ams1-ib.adnxs.com
 0.0.0.0	ams1.ib.adnxs.com
@@ -4594,7 +4593,6 @@
 0.0.0.0	analytics.amakings.com
 0.0.0.0	analytics.analytics-egain.com
 0.0.0.0	analytics.anvato.net
-0.0.0.0	analyticsapi.happypancake.net
 0.0.0.0	analytics-api-samples.googlecode.com
 0.0.0.0	analytics-api.samsunghealthcn.com
 0.0.0.0	analytics.archive.org
@@ -9087,6 +9085,7 @@
 0.0.0.0	compnet.us.intellitxt.com
 0.0.0.0	COMpolice.com
 0.0.0.0	COMpolice.net
+0.0.0.0	comprabanner.it
 0.0.0.0	compufixshop.com
 0.0.0.0	compulenta.ru.intellitxt.com
 0.0.0.0	computeractive.uk.intellitxt.com
@@ -9539,7 +9538,6 @@
 0.0.0.0	co.vaicore.site
 0.0.0.0	co.vaicore.xyz
 0.0.0.0	cover9.adultfriendfinder.com
-0.0.0.0	cowbelltime.com
 0.0.0.0	cowboy.contextuads.com
 0.0.0.0	cowcotland.fr.intellitxt.com
 0.0.0.0	cox.deliveryengine.adswizz.com
@@ -10606,7 +10604,6 @@
 0.0.0.0	dooror.com
 0.0.0.0	doors.co.kr
 0.0.0.0	dopemobi.offerstrack.net
-0.0.0.0	doqpm.click
 0.0.0.0	dorianbaroque.org
 0.0.0.0	dosugcz.biz
 0.0.0.0	dos.velek.com
@@ -14119,7 +14116,6 @@
 0.0.0.0	i.ctnsnet.com
 0.0.0.0	ic.tynt.com
 0.0.0.0	icydk.us.intellitxt.com
-0.0.0.0	icywinter.com
 0.0.0.0	id11938.luxup.ru
 0.0.0.0	id1.cn
 0.0.0.0	id3103.com
@@ -14434,7 +14430,6 @@
 0.0.0.0	im.jiguang.cn
 0.0.0.0	immanalytics.com
 0.0.0.0	immediatemedia.amp.permutive.com
-0.0.0.0	immensehoney.com
 0.0.0.0	immobili.oewabox.at
 0.0.0.0	immosuch.oewabox.at
 0.0.0.0	imnotobsessed.us.intellitxt.com
@@ -18779,7 +18774,6 @@
 0.0.0.0	offers.gateway-lts450.com
 0.0.0.0	offers.impower.com
 0.0.0.0	offer.slgnt.eu
-0.0.0.0	offers.ltsc-has.com
 0.0.0.0	offers.nordvpn.com
 0.0.0.0	offer.sponsorpay.com
 0.0.0.0	offers.royalvegascasino.com
@@ -22461,7 +22455,6 @@
 0.0.0.0	sendhtml.net
 0.0.0.0	sendingurl.com
 0.0.0.0	sendingurl.net
-0.0.0.0	sendmepixel.com
 0.0.0.0	send.microadinc.com
 0.0.0.0	seniului.v6.navy
 0.0.0.0	sensahome.fr
@@ -23168,7 +23161,6 @@
 0.0.0.0	sombersurprise.com
 0.0.0.0	somethingawful.crwdcntrl.net
 0.0.0.0	sommelier.futurehybrid.tech
-0.0.0.0	somniture.stuff.co.nz
 0.0.0.0	somoaudience.com
 0.0.0.0	somuchrain.com
 0.0.0.0	sonar-iad.xx.fbcdn.net
@@ -35657,7 +35649,6 @@
 ::	amp.permutive.com
 ::	amp.rd.linksynergy.com
 ::	amprtc.media.net
-::	ampscamp.net
 ::	amrytt.adk2x.com
 ::	ams1-ib.adnxs.com
 ::	ams1.ib.adnxs.com
@@ -35691,7 +35682,6 @@
 ::	analytics.amakings.com
 ::	analytics.analytics-egain.com
 ::	analytics.anvato.net
-::	analyticsapi.happypancake.net
 ::	analytics-api-samples.googlecode.com
 ::	analytics-api.samsunghealthcn.com
 ::	analytics.archive.org
@@ -40184,6 +40174,7 @@
 ::	compnet.us.intellitxt.com
 ::	COMpolice.com
 ::	COMpolice.net
+::	comprabanner.it
 ::	compufixshop.com
 ::	compulenta.ru.intellitxt.com
 ::	computeractive.uk.intellitxt.com
@@ -40636,7 +40627,6 @@
 ::	co.vaicore.site
 ::	co.vaicore.xyz
 ::	cover9.adultfriendfinder.com
-::	cowbelltime.com
 ::	cowboy.contextuads.com
 ::	cowcotland.fr.intellitxt.com
 ::	cox.deliveryengine.adswizz.com
@@ -41703,7 +41693,6 @@
 ::	dooror.com
 ::	doors.co.kr
 ::	dopemobi.offerstrack.net
-::	doqpm.click
 ::	dorianbaroque.org
 ::	dosugcz.biz
 ::	dos.velek.com
@@ -45216,7 +45205,6 @@
 ::	i.ctnsnet.com
 ::	ic.tynt.com
 ::	icydk.us.intellitxt.com
-::	icywinter.com
 ::	id11938.luxup.ru
 ::	id1.cn
 ::	id3103.com
@@ -45531,7 +45519,6 @@
 ::	im.jiguang.cn
 ::	immanalytics.com
 ::	immediatemedia.amp.permutive.com
-::	immensehoney.com
 ::	immobili.oewabox.at
 ::	immosuch.oewabox.at
 ::	imnotobsessed.us.intellitxt.com
@@ -49876,7 +49863,6 @@
 ::	offers.gateway-lts450.com
 ::	offers.impower.com
 ::	offer.slgnt.eu
-::	offers.ltsc-has.com
 ::	offers.nordvpn.com
 ::	offer.sponsorpay.com
 ::	offers.royalvegascasino.com
@@ -53558,7 +53544,6 @@
 ::	sendhtml.net
 ::	sendingurl.com
 ::	sendingurl.net
-::	sendmepixel.com
 ::	send.microadinc.com
 ::	seniului.v6.navy
 ::	sensahome.fr
@@ -54265,7 +54250,6 @@
 ::	sombersurprise.com
 ::	somethingawful.crwdcntrl.net
 ::	sommelier.futurehybrid.tech
-::	somniture.stuff.co.nz
 ::	somoaudience.com
 ::	somuchrain.com
 ::	sonar-iad.xx.fbcdn.net
