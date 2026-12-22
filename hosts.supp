@@ -1,5 +1,5 @@
 #<local-data>
-# Ad blocking hosts generated Tue 22 Dec 21:06:06 +03 2026
+# Ad blocking hosts generated Tue 22 Dec 22:06:08 +03 2026
 # Total number of blocked lines: 62184
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
@@ -17312,7 +17312,7 @@
 0.0.0.0	milbglobal.112.2o7.net
 0.0.0.0	military.us.intellitxt.com
 0.0.0.0	milkfountain.com
-0.0.0.0	millida.net/
+0.0.0.0	millida.net
 0.0.0.0	milotree.com
 0.0.0.0	milyondolar.com
 0.0.0.0	mimikacooney.acemlnc.com
@@ -48403,7 +48403,7 @@
 ::	milbglobal.112.2o7.net
 ::	military.us.intellitxt.com
 ::	milkfountain.com
-::	millida.net/
+::	millida.net
 ::	milotree.com
 ::	milyondolar.com
 ::	mimikacooney.acemlnc.com
