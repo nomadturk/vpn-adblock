@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Fri 25 Dec 15:06:05 +03 2026
-# Total number of blocked lines: 62180
+# Ad blocking hosts generated Fri 25 Dec 16:06:06 +03 2026
+# Total number of blocked lines: 62162
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -3103,7 +3103,6 @@
 0.0.0.0	ads-img.mozilla.org
 0.0.0.0	ads.imguol.com
 0.0.0.0	ads.imgur.com
-0.0.0.0	ads-impressions.com
 0.0.0.0	adsim.sabah.com.tr
 0.0.0.0	ads.indeed.com
 0.0.0.0	ads.independent.com.mt
@@ -3259,7 +3258,6 @@
 0.0.0.0	adsmoloco.com
 0.0.0.0	ads.mondogames.com
 0.0.0.0	ads.monetize-me.com
-0.0.0.0	ads-monitor.xyz
 0.0.0.0	ads.mopub.com
 0.0.0.0	ads.morningstar.com
 0.0.0.0	ads.mouseplanet.com
@@ -3831,7 +3829,6 @@
 0.0.0.0	ads.zamunda.se
 0.0.0.0	ads.zedo.com
 0.0.0.0	ads.zeusclicks.com
-0.0.0.0	ads.zorvec.name
 0.0.0.0	ads.ztod.com
 0.0.0.0	ads.zynga.com
 0.0.0.0	adt598.com
@@ -4203,7 +4200,6 @@
 0.0.0.0	aff.adsurve.com
 0.0.0.0	aff.adventory.com
 0.0.0.0	affbeat.com
-0.0.0.0	affectionknit.com
 0.0.0.0	affec.tv
 0.0.0.0	aff.gittigidiyor.com
 0.0.0.0	affilcrtopcolle.112.2o7.net
@@ -5646,7 +5642,6 @@
 0.0.0.0	asemblee-nationale.fr
 0.0.0.0	asentia.fr
 0.0.0.0	aserv.motorsgate.com
-0.0.0.0	asewlfjqwlflkew.com
 0.0.0.0	as.featurelink.com
 0.0.0.0	as.gostats.com
 0.0.0.0	ash.creativecdn.com
@@ -6803,6 +6798,7 @@
 0.0.0.0	bluekai.com
 0.0.0.0	bluekai.com.edgekey.net
 0.0.0.0	bluelithium.com
+0.0.0.0	bluenest.net
 0.0.0.0	bluepartner.fr
 0.0.0.0	bluescreenalert.com
 0.0.0.0	blue.sexer.com
@@ -8340,7 +8336,6 @@
 0.0.0.0	cheatingdome.us.intellitxt.com
 0.0.0.0	chechla.cnixon.com
 0.0.0.0	checkfreevideos.net
-0.0.0.0	checkmyimp.com
 0.0.0.0	checkout360now.net
 0.0.0.0	check.rayjump.com
 0.0.0.0	checkstat.nl
@@ -9806,7 +9801,6 @@
 0.0.0.0	curtaincows.com
 0.0.0.0	curveshore.com
 0.0.0.0	c.us1.dyntrk.com
-0.0.0.0	cushiondrum.com
 0.0.0.0	customad.cnn.com
 0.0.0.0	customads.co
 0.0.0.0	customer.cludo.com
@@ -10455,7 +10449,6 @@
 0.0.0.0	discountclick.com
 0.0.0.0	discoverdemo.com
 0.0.0.0	discoverecommerce.tt.omtrdc.net
-0.0.0.0	discover-tech.io
 0.0.0.0	discoveryplus.popin.cc
 0.0.0.0	discreetfield.com
 0.0.0.0	dis.criteo.com
@@ -17773,7 +17766,6 @@
 0.0.0.0	mtrcss.com
 0.0.0.0	mtree.com
 0.0.0.0	m.tribalfusion.com
-0.0.0.0	mtrtb.com
 0.0.0.0	mtrx.go.sonobi.com
 0.0.0.0	mttwtrack.com
 0.0.0.0	mtvbrazil-services.vimn.com
@@ -17925,7 +17917,6 @@
 0.0.0.0	my.trgino.com
 0.0.0.0	myusersonline.com
 0.0.0.0	myvisualiq.net
-0.0.0.0	myweb3id.io
 0.0.0.0	mywebsearch.com
 0.0.0.0	mywifiext.fr
 0.0.0.0	myyearbookdigital.checkm8.com
@@ -19954,7 +19945,6 @@
 0.0.0.0	planrecanpost1.info
 0.0.0.0	plasmatv4free.com
 0.0.0.0	plasticker.fr
-0.0.0.0	platc-tester.com
 0.0.0.0	platform-api.sharethis.com
 0.0.0.0	platform.bidgear.com
 0.0.0.0	platform-cdn.sharethis.com
@@ -22768,6 +22758,7 @@
 0.0.0.0	show-m.mediav.com
 0.0.0.0	show-msgch.qq.com
 0.0.0.0	show.onenetworkdirect.net
+0.0.0.0	shredform.com
 0.0.0.0	shrek.6.cn
 0.0.0.0	shrillspoon.com
 0.0.0.0	shrimpsqueezed.com
@@ -26884,7 +26875,6 @@
 0.0.0.0	virginmobile.122.2o7.net
 0.0.0.0	viriginradio.fr
 0.0.0.0	v.irs01.com
-0.0.0.0	virtualvincent.com
 0.0.0.0	vis5.sexlist.com
 0.0.0.0	visana.fr
 0.0.0.0	visariomedia.com
@@ -27489,6 +27479,7 @@
 0.0.0.0	wikidevs.com
 0.0.0.0	wikiforosh.ir
 0.0.0.0	wikihow-com.videoplayerhub.com
+0.0.0.0	wikiquotations.com
 0.0.0.0	wildcard46.akstat.io.edgekey.net
 0.0.0.0	wildcard-ads-448740142.us-west-2.elb.amazonaws.com
 0.0.0.0	wildcard-ads-new-1653986885.us-east-1.elb.amazonaws.com
@@ -34192,7 +34183,6 @@
 ::	ads-img.mozilla.org
 ::	ads.imguol.com
 ::	ads.imgur.com
-::	ads-impressions.com
 ::	adsim.sabah.com.tr
 ::	ads.indeed.com
 ::	ads.independent.com.mt
@@ -34348,7 +34338,6 @@
 ::	adsmoloco.com
 ::	ads.mondogames.com
 ::	ads.monetize-me.com
-::	ads-monitor.xyz
 ::	ads.mopub.com
 ::	ads.morningstar.com
 ::	ads.mouseplanet.com
@@ -34920,7 +34909,6 @@
 ::	ads.zamunda.se
 ::	ads.zedo.com
 ::	ads.zeusclicks.com
-::	ads.zorvec.name
 ::	ads.ztod.com
 ::	ads.zynga.com
 ::	adt598.com
@@ -35292,7 +35280,6 @@
 ::	aff.adsurve.com
 ::	aff.adventory.com
 ::	affbeat.com
-::	affectionknit.com
 ::	affec.tv
 ::	aff.gittigidiyor.com
 ::	affilcrtopcolle.112.2o7.net
@@ -36735,7 +36722,6 @@
 ::	asemblee-nationale.fr
 ::	asentia.fr
 ::	aserv.motorsgate.com
-::	asewlfjqwlflkew.com
 ::	as.featurelink.com
 ::	as.gostats.com
 ::	ash.creativecdn.com
@@ -37892,6 +37878,7 @@
 ::	bluekai.com
 ::	bluekai.com.edgekey.net
 ::	bluelithium.com
+::	bluenest.net
 ::	bluepartner.fr
 ::	bluescreenalert.com
 ::	blue.sexer.com
@@ -39429,7 +39416,6 @@
 ::	cheatingdome.us.intellitxt.com
 ::	chechla.cnixon.com
 ::	checkfreevideos.net
-::	checkmyimp.com
 ::	checkout360now.net
 ::	check.rayjump.com
 ::	checkstat.nl
@@ -40895,7 +40881,6 @@
 ::	curtaincows.com
 ::	curveshore.com
 ::	c.us1.dyntrk.com
-::	cushiondrum.com
 ::	customad.cnn.com
 ::	customads.co
 ::	customer.cludo.com
@@ -41544,7 +41529,6 @@
 ::	discountclick.com
 ::	discoverdemo.com
 ::	discoverecommerce.tt.omtrdc.net
-::	discover-tech.io
 ::	discoveryplus.popin.cc
 ::	discreetfield.com
 ::	dis.criteo.com
@@ -48862,7 +48846,6 @@
 ::	mtrcss.com
 ::	mtree.com
 ::	m.tribalfusion.com
-::	mtrtb.com
 ::	mtrx.go.sonobi.com
 ::	mttwtrack.com
 ::	mtvbrazil-services.vimn.com
@@ -49014,7 +48997,6 @@
 ::	my.trgino.com
 ::	myusersonline.com
 ::	myvisualiq.net
-::	myweb3id.io
 ::	mywebsearch.com
 ::	mywifiext.fr
 ::	myyearbookdigital.checkm8.com
@@ -51043,7 +51025,6 @@
 ::	planrecanpost1.info
 ::	plasmatv4free.com
 ::	plasticker.fr
-::	platc-tester.com
 ::	platform-api.sharethis.com
 ::	platform.bidgear.com
 ::	platform-cdn.sharethis.com
@@ -53857,6 +53838,7 @@
 ::	show-m.mediav.com
 ::	show-msgch.qq.com
 ::	show.onenetworkdirect.net
+::	shredform.com
 ::	shrek.6.cn
 ::	shrillspoon.com
 ::	shrimpsqueezed.com
@@ -57973,7 +57955,6 @@
 ::	virginmobile.122.2o7.net
 ::	viriginradio.fr
 ::	v.irs01.com
-::	virtualvincent.com
 ::	vis5.sexlist.com
 ::	visana.fr
 ::	visariomedia.com
@@ -58578,6 +58559,7 @@
 ::	wikidevs.com
 ::	wikiforosh.ir
 ::	wikihow-com.videoplayerhub.com
+::	wikiquotations.com
 ::	wildcard46.akstat.io.edgekey.net
 ::	wildcard-ads-448740142.us-west-2.elb.amazonaws.com
 ::	wildcard-ads-new-1653986885.us-east-1.elb.amazonaws.com
