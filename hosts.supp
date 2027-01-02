@@ -1,6 +1,6 @@
 #<local-data>
-# Ad blocking hosts generated Sat  2 Jan 10:06:05 +03 2027
-# Total number of blocked lines: 62164
+# Ad blocking hosts generated Sat  2 Jan 11:06:05 +03 2027
+# Total number of blocked lines: 62166
 0.0.0.0	00000.uno
 0.0.0.0	005.free-counter.co.uk
 0.0.0.0	006.free-counter.co.uk
@@ -5607,6 +5607,7 @@
 0.0.0.0	art-offer.com
 0.0.0.0	artwork.aim4media.com
 0.0.0.0	ar.umeng.com
+0.0.0.0	arvix.org
 0.0.0.0	ar.voicefive.com
 0.0.0.0	a.rvttrack.com
 0.0.0.0	as00.estara.com
@@ -36688,6 +36689,7 @@
 ::	art-offer.com
 ::	artwork.aim4media.com
 ::	ar.umeng.com
+::	arvix.org
 ::	ar.voicefive.com
 ::	a.rvttrack.com
 ::	as00.estara.com
